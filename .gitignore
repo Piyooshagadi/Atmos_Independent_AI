@@ -1,1 +1,27 @@
 .venv/
+# Python cache
+__pycache__/
+*.pyc
+
+# Compiled Java files
+build/
+
+# Temporary backups
+*.bak
+evaluate_before_2m.py
+
+# Intermediate model checkpoints
+models/ppo_*_steps.zip
+models/extended/
+models/enhanced/
+
+# Duplicate models
+models/atomas_ppo_original.zip
+models/atomas_ppo.zip
+
+# Duplicate training log
+results/training.monitor.csv
+
+# Virtual environments
+.venv/
+venv/

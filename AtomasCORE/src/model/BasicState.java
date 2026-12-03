@@ -22,6 +22,8 @@ public class BasicState implements State {
     private int bound;
     private boolean minusFlag;
 
+    public static void setSeed(long seed) { RNG.setSeed(seed); }
+
     public BasicState() {
         elements = new LinkedList<>();
         reset();
@@ -164,7 +166,7 @@ public class BasicState implements State {
             return 0;
         }
 
-        double p = Math.random();
+        double p = RNG.nextDouble();
 
         // Put Dark Plus chance 1/90 if score > 750
         if (score > DARK_PLUS_MIN_SCORE) {
@@ -188,7 +190,7 @@ public class BasicState implements State {
             return 0;
         }
 
-        p = Math.random();
+        p = RNG.nextDouble();
 
         //TODO: Deal with lower elements.  Does this make sense?
         // (number of lower atoms on the board )/(number of all atoms on the board)* (1/3)
@@ -357,3 +359,4 @@ public class BasicState implements State {
         return sb.toString();
     }
 }
+

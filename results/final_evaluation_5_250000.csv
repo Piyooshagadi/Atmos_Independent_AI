@@ -1,0 +1,31 @@
+agent,seed,score,turns,truncated
+Random,250000,4,17,False
+Random,250001,0,15,False
+Random,250002,28,23,False
+Random,250003,69,33,False
+Random,250004,3,17,False
+Heuristic,250000,309,104,False
+Heuristic,250001,185,75,False
+Heuristic,250002,253,90,False
+Heuristic,250003,111,47,False
+Heuristic,250004,51,33,False
+PPO 10K,250000,52,35,False
+PPO 10K,250001,37,31,False
+PPO 10K,250002,28,24,False
+PPO 10K,250003,0,16,False
+PPO 10K,250004,23,29,False
+PPO 500K,250000,43,33,False
+PPO 500K,250001,3,18,False
+PPO 500K,250002,16,20,False
+PPO 500K,250003,31,31,False
+PPO 500K,250004,31,33,False
+PPO 2M,250000,13,22,False
+PPO 2M,250001,61,45,False
+PPO 2M,250002,59,37,False
+PPO 2M,250003,13,22,False
+PPO 2M,250004,62,43,False
+Enhanced PPO,250000,567,171,False
+Enhanced PPO,250001,524,164,False
+Enhanced PPO,250002,62,41,False
+Enhanced PPO,250003,179,77,False
+Enhanced PPO,250004,69,45,False
