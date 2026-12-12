@@ -260,10 +260,7 @@ This independent project extends the simulator with a training
 bridge, reinforcement learning environments, PPO experiments,
 evaluation tools and an interactive demonstration.
 
-ChatGPT provided substantial assistance with code generation,
-algorithm design, debugging, evaluation scripts, visualization
-and documentation. Training and evaluation were executed locally
-by the student, and the reported results are based on those runs.
+
 
 ## Conclusion
 
